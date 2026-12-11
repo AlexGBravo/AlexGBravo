@@ -20,24 +20,18 @@
 
 ## Proyectos destacados
 
-### 🌟 LIN Inventory
+### 🌟 Emma · Asistente de LIN Workplace
 
-![.Modo claro](./assets/inventory.png)
+![Emma](./assets/assistant.png)
 
-
-
-Aplicación nativa (Android y Windows)
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN)
-
-Aplicación web
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Inventory.Web)
+Tu asistente para correo, agenda, contactos, notas y tableros en una sola conversación.
 
 
-### 🌟 LIN Allo
+### 🌟 LIN Chat
 
-![.Modo claro](./assets/allo.png)
+![Chat](./assets/chat.png)
+
+Canales, mensajes directos, reuniones y llamadas.
 
 Aplicación nativa (Android y Windows)
 
@@ -48,9 +42,16 @@ Aplicación web
 [![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Chat)
 
 
+### 🌟 LIN Correo
+
+![Correo](./assets/email.png)
+
+Bandeja, etiquetas y resúmenes con IA en el portátil, la tablet y el teléfono.
+
+
 ### 🌟 LIN Notes
 
-![.Modo claro](./assets/notes.png)
+![Notes](./assets/notes.png)
 
 Aplicación nativa (Android y Windows)
 
@@ -63,7 +64,7 @@ Aplicación web
 
 ### 🌟 LIN Calendar
 
-![.Modo claro](./assets/calendar.png)
+![Calendar](./assets/calendar.png)
 
 Aplicación nativa (Android y Windows)
 
@@ -75,11 +76,32 @@ Aplicación web
 
 
 
+### 🌟 LIN Contactos
+
+![Contactos](./assets/contacts.png)
+
+Gestiona tus contactos, grupos y cumpleaños desde cualquier dispositivo.
+
+
+### 🌟 LIN Lienzo
+
+![Lienzo](./assets/lienzo.png)
+
+La pizarra infinita de tu equipo: notas, formas y flechas en tiempo real.
+
+
 ### 🌟 LIN Vault
 
-![.Modo claro](./assets/vault.png)
+![Vault](./assets/vault.png)
 
 [![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Vault)
+
+
+### 🌟 Mi cuenta
+
+![Mi cuenta](./assets/account.png)
+
+Tu perfil, tu seguridad y tus preferencias en todas las aplicaciones de LIN Workplace.
 
 
 ## Revisa mas de mis proyectos.
