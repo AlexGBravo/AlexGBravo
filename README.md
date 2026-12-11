@@ -33,6 +33,8 @@ Consola para crear y administrar tus recursos en la nube: apps .NET, Node.js, ba
 
 Tu asistente para correo, agenda, contactos, notas y tableros en una sola conversación.
 
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Assistant)
+
 
 ### LIN Chat
 
@@ -40,13 +42,7 @@ Tu asistente para correo, agenda, contactos, notas y tableros en una sola conver
 
 Canales, mensajes directos, reuniones y llamadas.
 
-Aplicación nativa (Android y Windows)
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Chat.App)
-
-Aplicación web
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Chat)
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Chat)
 
 
 ### LIN Correo
@@ -55,32 +51,21 @@ Aplicación web
 
 Bandeja, etiquetas y resúmenes con IA en el portátil, la tablet y el teléfono.
 
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Mail)
+
 
 ### LIN Notes
 
 ![Notes](./assets/notes.png)
 
-Aplicación nativa (Android y Windows)
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Notes)
-
-Aplicación web
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Notes.Web)
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Notes)
 
 
 ### LIN Calendar
 
 ![Calendar](./assets/calendar.png)
 
-Aplicación nativa (Android y Windows)
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Calendar.App)
-
-Aplicación web
-
-[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Calendar.Client)
-
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Calendar)
 
 
 ### LIN Contactos
@@ -89,12 +74,16 @@ Aplicación web
 
 Gestiona tus contactos, grupos y cumpleaños desde cualquier dispositivo.
 
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Contacts)
+
 
 ### LIN Lienzo
 
 ![Lienzo](./assets/lienzo.png)
 
 La pizarra infinita de tu equipo: notas, formas y flechas en tiempo real.
+
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Lienzo)
 
 
 ### LIN Vault
@@ -109,6 +98,8 @@ La pizarra infinita de tu equipo: notas, formas y flechas en tiempo real.
 ![Mi cuenta](./assets/account.png)
 
 Tu perfil, tu seguridad y tus preferencias en todas las aplicaciones de LIN Workplace.
+
+[![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Workplace.Account)
 
 
 ## Revisa mas de mis proyectos.
