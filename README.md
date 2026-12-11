@@ -20,14 +20,14 @@
 
 ## Proyectos destacados
 
-### 🌟 Emma · Asistente de LIN Workplace
+### Emma · Asistente de LIN Workplace
 
 ![Emma](./assets/assistant.png)
 
 Tu asistente para correo, agenda, contactos, notas y tableros en una sola conversación.
 
 
-### 🌟 LIN Chat
+### LIN Chat
 
 ![Chat](./assets/chat.png)
 
@@ -42,14 +42,14 @@ Aplicación web
 [![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Chat)
 
 
-### 🌟 LIN Correo
+### LIN Correo
 
 ![Correo](./assets/email.png)
 
 Bandeja, etiquetas y resúmenes con IA en el portátil, la tablet y el teléfono.
 
 
-### 🌟 LIN Notes
+### LIN Notes
 
 ![Notes](./assets/notes.png)
 
@@ -62,7 +62,7 @@ Aplicación web
 [![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Notes.Web)
 
 
-### 🌟 LIN Calendar
+### LIN Calendar
 
 ![Calendar](./assets/calendar.png)
 
@@ -76,28 +76,28 @@ Aplicación web
 
 
 
-### 🌟 LIN Contactos
+### LIN Contactos
 
 ![Contactos](./assets/contacts.png)
 
 Gestiona tus contactos, grupos y cumpleaños desde cualquier dispositivo.
 
 
-### 🌟 LIN Lienzo
+### LIN Lienzo
 
 ![Lienzo](./assets/lienzo.png)
 
 La pizarra infinita de tu equipo: notas, formas y flechas en tiempo real.
 
 
-### 🌟 LIN Vault
+### LIN Vault
 
 ![Vault](./assets/vault.png)
 
 [![Github](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LINServices/LIN.Vault)
 
 
-### 🌟 Mi cuenta
+### Mi cuenta
 
 ![Mi cuenta](./assets/account.png)
 
